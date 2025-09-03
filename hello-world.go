@@ -1,11 +1,13 @@
 package main
 
-import "fmt"
+//import "fmt"
 
 func main() {
-	fmt.Print("Hello, ")
-	fmt.Println("world!")
-	fmt.Println("Is there anybody in there?\n")
+	//fmt.Print("Hello, ")
+	//fmt.Println("world!")
+	//fmt.Println("Is there anybody in there?\n")
 
-	GivingOutputs(GettingInputs())
+	//GivingOutputs(GettingInputs())
+
+	StringOperations()
 }
